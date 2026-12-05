@@ -2,6 +2,10 @@
 
 A text classification system that assigns a Kinyarwanda news article to one of 14 categories (politics, sport, economy, health, entertainment, history, technology, tourism, culture, fashion, religion, environment, education, relationship).
 
+<img src="docs/kinnews-demo.gif" alt="The live app classifying a Kinyarwanda sports article as Sport with 86.3 percent confidence" width="640">
+
+*The deployed model classifying a sports article in the live app.*
+
 ## Project links
 
 - Live app: [https://kinnews.streamlit.app](https://kinnews.streamlit.app)
@@ -139,6 +143,7 @@ Streamlit Community Cloud puts inactive apps to sleep. If the live link does not
 │   ├── label_map.json       Index to class-name mapping (0 to 13)
 │   ├── config.json          Model metadata read by the app
 │   └── stopwords.txt        Kinyarwanda stopword list used in preprocessing
+├── docs/                    Demo GIF shown at the top of this README
 ├── notebook/                End-to-end training and evaluation notebook
 └── report/                  Final summative report (PDF)
 ```
